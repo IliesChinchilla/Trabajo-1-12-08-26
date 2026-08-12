@@ -1,0 +1,102 @@
+#include <iostream>
+#include <string>
+using namespace std;
+
+// cout << ""<<  <<endl;
+
+int main() {
+
+    cout<<"***EJEMPLO 1***"<<endl;
+
+    int edad = 18;
+    double promedio = 87.5;
+    string nombre = "Ana";
+
+
+
+    cout << "Edad: " << edad << endl ;
+    cout << "Promedio: " << promedio << endl ;
+    cout << "Nombre: " << nombre << endl ;
+
+
+
+
+    cout << "***EJEMPLO 2***"<< endl;
+
+    /*int es enteros. Hace casteos, osea que convierte los numeros dados a enteros. ejemplo int m = 3.5 dara 3
+    double para numeros decimales
+     string para caracteres, una cadena de chars
+     Char es un solo caracter
+     bool Verdadero/Falso
+     */
+
+    int cantidadEstudiantes = 32;
+    double temperatura = 27.8;
+    string curso = "Programacion";
+    bool aprobado = true;
+    char seccion = 'A';
+
+    cout << "cantidadEstudiantes: " << cantidadEstudiantes << endl ;
+    cout << "temperatura: " << temperatura << endl ;
+    cout << "curso: " << curso << endl ;
+    cout << "aprobado: " << aprobado << endl ;
+    cout << "Seccion: " << seccion << endl ;
+
+
+    cout << "***EJEMPLO 3***"<< endl;
+
+    /*BIEN
+    int cantidadEstudiantes;
+    double precioUnitario;
+    bool tieneBeca;
+
+    //EVITAR
+    int x;
+    double p;
+    bool b;
+
+
+    Sin espacios ni tildes
+    En C++ es comun camelCase o snake_case
+    Debe empezar con letra o guion bajo, no con numero
+    no use palabras reservadas: int,return,if,while
+    */
+
+
+    cout << "***EJEMPLO 4***"<< endl;
+
+    int edad_2 = 0;
+    cout << "digite su edad: ";
+    cin >> edad_2;
+    cout << "Edad: "<< edad_2 <<endl;
+
+
+    cout << "***EJEMPLO 5***"<< endl;
+
+    double nota_1 = 87;
+    double nota_2 = 99;
+    double nota_3 = 95;
+    int cantidad = 8;
+
+    double promedio_2 = (nota_1 + nota_2 + nota_3)/3.0;
+    int sobrante = cantidad % 2;
+
+    cout << "Promedio: "<< promedio_2 <<endl;
+    cout << "Sobrante: "<< sobrante <<endl;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    return 0;
+}
